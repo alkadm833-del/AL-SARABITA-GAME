@@ -1,0 +1,6 @@
+{
+  "name": "السرابتة | AL-SARABITA",
+  "description": "لعبة السرابتة الجماعية أونلاين للخداع والغموض والتحقيق، مع غرف خاصة، بطاقات سرية، محادثة صوتية فورية، أدوار خاصة، تصويت، وتصنيف تنافسي.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
